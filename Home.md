@@ -1,1 +1,1 @@
-http://blog.madhukaraphatak.com/spark-rdd-fold/
+welcome
